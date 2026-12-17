@@ -1,0 +1,9 @@
+{
+    "model_name": "tuned_HistGradientBoostingRegressor",
+    "model_version": "hgb_v1",
+    "model_path": "models/versions/hgb_v1.joblib",
+    "MAE": 10.1648,
+    "RMSE": 12.9204,
+    "R2": 0.1273,
+    "status": "production"
+}

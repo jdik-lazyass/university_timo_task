@@ -1,0 +1,20 @@
+{
+    "test_batch": "batch_02",
+    "test_records": 691,
+    "production_model": "hgb_v1",
+    "candidate_model": "hgb_candidate_20261217_201924",
+    "production_metrics": {
+        "MAE": 10.2804,
+        "RMSE": 12.9923,
+        "R2": 0.1844
+    },
+    "candidate_metrics": {
+        "MAE": 9.912,
+        "RMSE": 12.5375,
+        "R2": 0.2405
+    },
+    "candidate_better_MAE": true,
+    "candidate_better_RMSE": true,
+    "candidate_better_R2": true,
+    "note": "Production model was previously trained on base.csv. Therefore, this comparison is not a fully independent evaluation of the production model."
+}

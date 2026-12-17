@@ -1,0 +1,7 @@
+﻿batch_id,model,MAE,RMSE,R2,test_records
+batch_02,production_hgb_v1,10.2804,12.9923,0.1844,691
+batch_02,candidate,9.912,12.5375,0.2405,691
+batch_03,production_hgb_v1,10.2016,13.0445,-0.0121,792
+batch_03,candidate,10.1639,12.8173,0.0228,792
+batch_04,production_hgb_v1,10.3936,13.0947,-0.0539,666
+batch_04,candidate,10.4997,13.2455,-0.0783,666

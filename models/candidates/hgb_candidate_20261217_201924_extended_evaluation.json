@@ -1,0 +1,32 @@
+{
+    "batch_03": {
+        "records_before_filter": 809,
+        "records_after_filter": 792,
+        "excluded_records": 17,
+        "production_hgb_v1": {
+            "MAE": 10.2016,
+            "RMSE": 13.0445,
+            "R2": -0.0121
+        },
+        "candidate": {
+            "MAE": 10.1639,
+            "RMSE": 12.8173,
+            "R2": 0.0228
+        }
+    },
+    "batch_04": {
+        "records_before_filter": 745,
+        "records_after_filter": 666,
+        "excluded_records": 79,
+        "production_hgb_v1": {
+            "MAE": 10.3936,
+            "RMSE": 13.0947,
+            "R2": -0.0539
+        },
+        "candidate": {
+            "MAE": 10.4997,
+            "RMSE": 13.2455,
+            "R2": -0.0783
+        }
+    }
+}

@@ -1,0 +1,46 @@
+{
+    "model_name": "HistGradientBoostingRegressor",
+    "model_version": "hgb_candidate_20261217_201924",
+    "model_path": "models/candidates/hgb_candidate_20261217_201924.joblib",
+    "training_records": 5764,
+    "training_sources": [
+        "data/processed/base.csv",
+        "data/incoming/batch_01.csv"
+    ],
+    "test_source": "data/incoming/batch_02.csv",
+    "test_records": 691,
+    "excluded_test_name_matches": 465,
+    "features": [
+        "Platform",
+        "Year_of_Release",
+        "Genre",
+        "Publisher",
+        "Developer",
+        "Rating"
+    ],
+    "target": "Critic_Score",
+    "parameters": {
+        "categorical_features": "from_dtype",
+        "early_stopping": "auto",
+        "interaction_cst": null,
+        "l2_regularization": 5.0,
+        "learning_rate": 0.1,
+        "loss": "squared_error",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 200,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 10,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "quantile": null,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+    },
+    "status": "candidate"
+}

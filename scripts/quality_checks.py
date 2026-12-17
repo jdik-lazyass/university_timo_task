@@ -183,10 +183,11 @@ def validate_batch(df):
     )
 
     invalid_year = (
-        year.isna()
-        | (year < MIN_YEAR)
-        | (year > MAX_YEAR)
+        year.notna()
+        & ((year < MIN_YEAR) | (year > MAX_YEAR))
     )
+
+    df["Year_of_Release"] = year
 
     rejected |= invalid_year
 
@@ -195,7 +196,7 @@ def validate_batch(df):
         "Q4. Диапазон Year_of_Release",
         invalid_year.sum(),
         True,
-        f"Год должен находиться в диапазоне {MIN_YEAR}–{MAX_YEAR}",
+        f"Год должен находиться в диапазоне {MIN_YEAR}–{MAX_YEAR}; пропуски допускаются",
     )
 
     genre = df["Genre"].astype("string").str.strip()
